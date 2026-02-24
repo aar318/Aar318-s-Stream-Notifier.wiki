@@ -1,0 +1,40 @@
+
+# Background API Requests
+The extension performs all API requests in the background using runtime messaging, ensuring fast, reliable data fetching without blocking the UI. This allows the panel to stay smooth and responsive while the background script handles Twitch and Kick lookups behind the scenes.
+
+What This Feature Does
+- Sends all Twitch and Kick API requests through the background script
+- Uses runtime messaging to communicate between the panel and background
+- Keeps the UI responsive by offloading network work
+- Ensures consistent behavior across tabs and profiles
+- Centralizes rate‑limiting, cooldown logic, and error handling
+- Supports cross‑platform merged streamers and multi‑profile setups
+
+## Why Background Requests Matter
+By moving API calls to the background script, the extension:
+- Avoids blocking the panel during network activity
+- Prevents duplicate requests from multiple open tabs
+- Ensures all tabs share the same up‑to‑date data
+- Keeps cooldowns, timestamps, and notification history consistent
+- Allows background checks to run even when the panel is closed
+It’s the backbone of the extension’s real‑time behavior.
+
+## How Runtime Messaging Works
+- The panel sends a message to the background script:
+- “Fetch Twitch status for these streamers”
+- “Check Kick live state”
+- “Update viewer counts”
+- “Run a full background check”
+- The background script performs the API requests
+- Handles rate limits
+- Applies cooldown logic
+- Merges cross‑platform data
+- Updates per‑profile history
+- The background script sends the results back to the panel
+- Live/offline status
+- Viewer counts
+- Thumbnails (Twitch)
+- Category/game info
+- Alert triggers
+- The panel updates the UI instantly without ever freezing
+Everything is asynchronous and optimized for smooth performance.
