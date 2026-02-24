@@ -1,7 +1,14 @@
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/6d763086-9099-48b8-aabd-d5947cf624cd" width="65%" alt="Quick Add from Streamers Button" />
-<img src="https://github.com/user-attachments/assets/cd1adc49-619d-45d7-8b60-dca3c3c044f0" width="30%" alt="Quick Add from Streamer Page" />
+
+  <a href="https://github.com/user-attachments/assets/6d763086-9099-48b8-aabd-d5947cf624cd">
+    <img src="https://github.com/user-attachments/assets/6d763086-9099-48b8-aabd-d5947cf624cd" width="65%" alt="Quick Add from Streamers Button" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/cd1adc49-619d-45d7-8b60-dca3c3c044f0">
+    <img src="https://github.com/user-attachments/assets/cd1adc49-619d-45d7-8b60-dca3c3c044f0" width="30%" alt="Quick Add from Streamer Page" />
+  </a>
+
 </div>
 
 # Quick Add Streamers
