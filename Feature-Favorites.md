@@ -1,0 +1,18 @@
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+<img src="https://github.com/user-attachments/assets/a9d34318-e452-49b1-b13b-7213476551aa" width="65%" alt="Favorites Example" />
+<img src="https://github.com/user-attachments/assets/af781440-9e8e-4c61-af03-26a61d60d325" width="30%" alt="Favorite Star Icon" />
+</div>
+
+# Favorite Streamers
+The Favorites system lets you highlight the streamers you care about most. Favorited streamers are pinned to the top of your list, making them easier to spot whenever they go live.
+
+What This Feature Does
+- Adds a star icon next to each streamer
+- Clicking the star marks them as a Favorite
+- Favorites are automatically sorted to the top of your list
+- Works across all profiles and platforms
+- Includes an optional audible alert when a favorite streamer goes live
+- Choose between a default chime or a custom audio file
+- Plays only once per live event (respects notification cooldowns)
+
