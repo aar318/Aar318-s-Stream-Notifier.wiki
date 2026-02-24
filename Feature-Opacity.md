@@ -1,6 +1,7 @@
-# Button + Panel Opacity
 
 <img width="282" height="76" alt="{EAF64659-2036-474E-9395-60F6DDBD9538}" src="https://github.com/user-attachments/assets/92e09452-f77d-441c-82c7-3f4ac0d87db3" />
+
+# Button + Panel Opacity
 
 You can adjust the transparency of:
 1. The Floating Streamers Button
