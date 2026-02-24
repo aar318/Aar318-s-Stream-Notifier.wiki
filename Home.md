@@ -3,16 +3,19 @@ Real‑time Live Alerts for Twitch & Kick
 Never miss a moment.
 Stream Notifier is a lightweight, floating utility that lets you monitor the live status of your favorite Twitch and Kick streamers from any tab in your browser. It stays out of the way until you need it — then expands into a powerful dashboard with previews, filters, profiles, and customization options.
 
-📘 Quick Navigation
-Getting Started
-- [[Installation GuideInstallation]]
-- [[Feature ListFeatures]]
-- [[Holiday ThemesHoliday-Themes]]
-Using the Extension
-- [[FAQ & TroubleshootingFAQ]]
-- [[Known IssuesKnown-Issues]]
-Development
-- [[ChangelogChangelog]]
+# 📘 Quick Navigation
+
+### Getting Started
+- [[Installation Guide|Installation]]
+- [[Feature List|Features]]
+- [[Holiday Themes|Holiday-Themes]]
+
+### Using the Extension
+- [[FAQ & Troubleshooting|FAQ]]
+- [[Known Issues|Known-Issues]]
+
+### Development
+- [[Changelog|Changelog]]
 
 ⭐ Key Features
 Universal Overlay
@@ -32,9 +35,15 @@ Privacy‑Focused
 All data — streamers, profiles, settings — is stored locally on your device.
 No external servers. No tracking. No analytics.
 
-🖼️ Screenshots
-Below are a few examples of the extension in action:
-<img width="1280" height="800" alt="Example_1_streamers" src="https://github.com/user-attachments/assets/7698e63a-f773-4a9a-a2bc-e47e3ce1efc5" />
-<img width="640" height="400" alt="Example_2_exclusions" src="https://github.com/user-attachments/assets/ebcc0a47-05a7-49e3-bd85-69c0e135d3df" />
-<img width="1280" height="800" alt="Example_3_settings" src="https://github.com/user-attachments/assets/1fe7dc5f-963e-4ef4-83ea-7bbb6bed677b" />
+# 🖼️ Screenshots
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+
+  <img src="https://github.com/user-attachments/assets/7698e63a-f773-4a9a-a2bc-e47e3ce1efc5" width="32%" alt="Streamers Panel" />
+  
+  <img src="https://github.com/user-attachments/assets/ebcc0a47-05a7-49e3-bd85-69c0e135d3df" width="32%" alt="Exclusions Panel" />
+  
+  <img src="https://github.com/user-attachments/assets/1fe7dc5f-963e-4ef4-83ea-7bbb6bed677b" width="32%" alt="Settings Panel" />
+
+</div>
 
