@@ -1,4 +1,4 @@
-### Documentation Index
+### Aar318's Stream Notifier Documentation
 * **[[Home|Home]]**
 * **[[Feature List|Features]]**
 
