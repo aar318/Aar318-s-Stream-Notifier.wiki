@@ -1,9 +1,30 @@
 # Aar318’s Stream Notifier
+<div style="margin-bottom: 20px;">
+
+  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+     style="
+       display: inline-block;
+       padding: 10px 18px;
+       background: #ffdd57;
+       color: #000;
+       font-weight: bold;
+       border-radius: 6px;
+       text-decoration: none;
+       font-size: 16px;
+       transition: transform 0.15s ease;
+     "
+     onmouseenter="this.style.transform='scale(1.15)'"
+     onmouseleave="this.style.transform='scale(1)'">
+    ☕ Donate
+  </a>
+
+</div>
+
 Real‑time Live Alerts for Twitch & Kick
 Never miss a moment.
 Stream Notifier is a lightweight, floating utility that lets you monitor the live status of your favorite Twitch and Kick streamers from any tab in your browser. It stays out of the way until you need it — then expands into a powerful dashboard with previews, filters, profiles, and customization options.
 
-# 📘 Quick Navigation
+## 📘 Quick Navigation
 
 ### Getting Started
 - [[Installation Guide|Installation]]
@@ -17,23 +38,23 @@ Stream Notifier is a lightweight, floating utility that lets you monitor the liv
 ### Development
 - [[Changelog|Changelog]]
 
-⭐ Key Features
-Universal Overlay
+## ⭐ Key Features
+### Universal Overlay
 A persistent, draggable “Streamers” button that expands into a dashboard — check who’s live without leaving your current website.
-Streamer Lists & Favorites
+### Streamer Lists & Favorites
 Add streamers manually or auto‑detect them from the page you’re on. Mark favorites to pin them to the top.
-Preview stream audio or even watch a live Kick iframe preview.
-Custom Profiles
-Create multiple profiles (e.g., Gaming, Work, Late Night) and switch between them instantly.
-Excluded Domains
-Hide the floating button on specific websites using domain or URL‑pattern exclusions.
-Smart Notifications
+### Preview stream audio or even watch a live Kick iframe preview.
+### Custom Profiles
+### Create multiple profiles (e.g., Gaming, Work, Late Night) and switch between them instantly.
+### Excluded Domains
+### Hide the floating button on specific websites using domain or URL‑pattern exclusions.
+### Smart Notifications
 Desktop notifications with cooldown logic to avoid spam when streams restart.
-Deep Customization
+### Deep Customization
 Dark mode, holiday themes, custom accent colors, simplified UI mode, adjustable opacity, and more.
-Privacy‑Focused
+### Privacy‑Focused
 All data — streamers, profiles, settings — is stored locally on your device.
-No external servers. No tracking. No analytics.
+### No external servers. No tracking. No analytics.
 
 # 🖼️ Screenshots
 
