@@ -1,0 +1,13 @@
+# Button + Panel Opacity
+
+<img width="282" height="76" alt="{EAF64659-2036-474E-9395-60F6DDBD9538}" src="https://github.com/user-attachments/assets/92e09452-f77d-441c-82c7-3f4ac0d87db3" />
+
+You can adjust the transparency of:
+1. The Floating Streamers Button
+This is the small, draggable button that appears on every supported page.
+Lowering its opacity makes it less distracting while browsing, especially on bright or content‑heavy sites.
+Raising the opacity makes it easier to spot at a glance.
+2. The Streamers Panel
+This controls the transparency of the expanded dashboard itself.
+A lower opacity lets the page behind it remain partially visible, which is useful when multitasking or monitoring streams while working.
+A higher opacity gives the panel a solid, focused look.
