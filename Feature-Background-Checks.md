@@ -1,0 +1,36 @@
+
+# Background Checks
+The Background Checks system is responsible for keeping your streamer data fresh. At regular intervals, the extension automatically checks every tracked streamer to update their live status, viewer count, thumbnails, and alert state — all without interrupting your browsing.
+
+What This Feature Does
+- Runs scheduled background checks at a configurable interval
+- Updates live/offline status for all tracked streamers
+- Refreshes viewer counts and thumbnails (Twitch)
+- Sends alerts when someone goes live
+- Resets the real‑time countdown after each check
+- Works across all profiles and tabs
+- Uses interaction detection to avoid interrupting active browsing
+
+## Interaction Detection
+To keep the experience smooth, the extension detects when you’re actively interacting with the UI:
+- Dragging the toggle button
+- Opening or navigating the panel
+- Typing in search
+- Editing settings
+- Scrolling through long lists
+
+When interaction is detected:
+- Background checks may delay slightly
+- The extension avoids updating UI elements mid‑interaction
+- Once you stop interacting, the check resumes normally
+This prevents flicker, layout shifts, or interruptions while you’re using the interface.
+
+## How It Works
+- A timer counts down to the next scheduled check
+- When the timer reaches zero:
+- The extension fetches live data from Twitch and Kick
+- Viewer counts and thumbnails update
+- New alerts are triggered if someone just went live
+- The countdown resets
+- Interaction detection ensures updates happen at safe moments
+Everything runs quietly in the background.
