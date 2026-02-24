@@ -1,7 +1,14 @@
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/9f0abbdc-d9bf-4c70-9ab7-46a85caba8f2" width="48%" alt="Simple UI Off" />
-<img src="https://github.com/user-attachments/assets/6b93bc6f-9f8f-4a82-b77e-4516c4c4ebc6" width="48%" alt="Simple UI On" />
+
+  <a href="https://github.com/user-attachments/assets/9f0abbdc-d9bf-4c70-9ab7-46a85caba8f2">
+    <img src="https://github.com/user-attachments/assets/9f0abbdc-d9bf-4c70-9ab7-46a85caba8f2" width="48%" alt="Simple UI Off" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/6b93bc6f-9f8f-4a82-b77e-4516c4c4ebc6">
+    <img src="https://github.com/user-attachments/assets/6b93bc6f-9f8f-4a82-b77e-4516c4c4ebc6" width="48%" alt="Simple UI On" />
+  </a>
+
 </div>
 
 # Simple UI Mode
