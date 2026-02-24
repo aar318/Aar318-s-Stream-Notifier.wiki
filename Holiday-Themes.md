@@ -35,3 +35,13 @@ Labor Day | 🇺🇸 | 2 days | Uses September 1 as reference.
 Halloween | 🎃 | 7 days | Covers the week around October 31.
 Veterans Day | 🇺🇸 | 2 days | Around November 11.
 Thanksgiving | 🦃 | 7 days | Uses November 25 as reference.
+
+
+🎨 Holiday Preview System
+The extension also includes a Holiday Preview panel inside the settings menu. This preview automatically identifies the next upcoming holiday based on today’s date and displays a small summary card showing:
+- The holiday’s emoji
+- The exact calendar date it will activate
+- The range window (how many days before/after the date the theme will appear)
+This gives users a quick, visual way to understand which seasonal theme is coming up next and when it will take effect.
+Preview example:
+<img width="282" height="96" alt="{50CDF837-0D7D-4B0C-B4E9-4CA0ED298BC2}" src="https://github.com/user-attachments/assets/128c2d7c-af38-47ef-8328-7a4a5e1a43bc" />
