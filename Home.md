@@ -37,20 +37,18 @@ No external servers. No tracking. No analytics.
 
 # 🖼️ Screenshots
 
-# 🖼️ Screenshots
-
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
 
   <a href="https://github.com/user-attachments/assets/7698e63a-f773-4a9a-a2bc-e47e3ce1efc5">
-    <img src="https://github.com/user-attachments/assets/7698e63a-f773-4a9a-a2bc-e47e3ce1efc5" width="32%" alt="Streamers Panel" />
+    <img src="https://github.com/user-attachments/assets/7698e63a-f773-4a9a-a2bc-e47e3ce1efc5" width="32%" />
   </a>
 
   <a href="https://github.com/user-attachments/assets/ebcc0a47-05a7-49e3-bd85-69c0e135d3df">
-    <img src="https://github.com/user-attachments/assets/ebcc0a47-05a7-49e3-bd85-69c0e135d3df" width="32%" alt="Exclusions Panel" />
+    <img src="https://github.com/user-attachments/assets/ebcc0a47-05a7-49e3-bd85-69c0e135d3df" width="32%" />
   </a>
 
   <a href="https://github.com/user-attachments/assets/1fe7dc5f-963e-4ef4-83ea-7bbb6bed677b">
-    <img src="https://github.com/user-attachments/assets/1fe7dc5f-963e-4ef4-83ea-7bbb6bed677b" width="32%" alt="Settings Panel" />
+    <img src="https://github.com/user-attachments/assets/1fe7dc5f-963e-4ef4-83ea-7bbb6bed677b" width="32%" />
   </a>
 
 </div>
