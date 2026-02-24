@@ -1,7 +1,7 @@
 
 # Changelog
 This page tracks all major updates, improvements, fixes, and new features added to the extension. It provides a clear history of how the project has evolved over time and links to the full Feature List for deeper explanations of each feature.
-➡️ See all features here: [[Feature ListFeatures]]
+➡️ See all features here: [[Feature List|Features]]
 
 ## Version 3.33.1.0 — Initial Public Release
 The first full release of the extension, including:
