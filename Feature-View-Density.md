@@ -1,8 +1,18 @@
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/5ee46b11-f23f-459a-9ce6-f98c16fb56e7" width="48%" alt="Full Density Example" />
-<img src="https://github.com/user-attachments/assets/9c03bca5-39b9-41e5-a588-cfa37b1fd91e" width="48%" alt="Compact Density Example" />
-<img src="https://github.com/user-attachments/assets/41c5cf6a-6fe3-4399-874a-456bd1243dce" width="48%" alt="Mini Density Example" />
+
+  <a href="https://github.com/user-attachments/assets/5ee46b11-f23f-459a-9ce6-f98c16fb56e7">
+    <img src="https://github.com/user-attachments/assets/5ee46b11-f23f-459a-9ce6-f98c16fb56e7" width="48%" alt="Full Density Example" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/9c03bca5-39b9-41e5-a588-cfa37b1fd91e">
+    <img src="https://github.com/user-attachments/assets/9c03bca5-39b9-41e5-a588-cfa37b1fd91e" width="48%" alt="Compact Density Example" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/41c5cf6a-6fe3-4399-874a-456bd1243dce">
+    <img src="https://github.com/user-attachments/assets/41c5cf6a-6fe3-4399-874a-456bd1243dce" width="48%" alt="Mini Density Example" />
+  </a>
+
 </div>
 
 # View Density Modes
