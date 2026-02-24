@@ -1,15 +1,73 @@
 ### Documentation Index
 * **[[Home|Home]]**
 * **[[Feature List|Features]]**
-    * [[Adjustable Opacity Sliders|Feature-Opacity]]
-    * [[Audio Preview|Feature-Audio-Preview]]
-    * [[Batch Add Detected Streamers|Feature-Batch-Add]]
-    * [[Clickable Streamer Rows|Feature-Clickable-Rows]]
+
+<details>
+<summary><strong>Feature Pages</strong></summary>
+
+#### Front End (UI / User Experience)
+* [[Adjustable opacity sliders|Feature-Opacity]]
+* [[Audio preview button with volume slider|Feature-Audio-Preview]]
+* [[Batch "Add detected streamers" popup|Feature-Batch-Add]]
+* [[Clickable streamer rows|Feature-Clickable-Rows]]
+* [[Custom color picker|Feature-Color-Picker]]
+* [[Dark mode toggle|Feature-Dark-Mode]]
+* [[Debug log output box|Feature-Debug-Log]]
+* [[Draggable floating toggle button|Feature-Draggable-Toggle]]
+* [[Favorite star system|Feature-Favorites]]
+* [[Holiday theme preview button|Holiday-Overview]]
+* [[Holiday-themed seasonal button styles|Holiday-Styling]]
+* [[Inline Kick iframe live preview|Feature-Kick-Iframe]]
+* [[Mobile bottom-drawer panel|Feature-Mobile-Drawer]]
+* [[“NEW” pulsing animation|Feature-New-Badge]]
+* [[Platform filter buttons|Feature-Platform-Filters]]
+* [[Platform-specific accent colors|Feature-Accent-Colors]]
+* [[Position lock button|Feature-Position-Lock]]
+* [[Quick “+ Add this Page” button|Feature-Quick-Add]]
+* [[Responsive grid layouts|Feature-Responsive-Grid]]
+* [[Search bar for filtering streamers|Feature-Search]]
+* [[Settings tab|Feature-Settings]]
+* [[Simple UI mode|Feature-Simple-UI]]
+* [[Streamer cards|Feature-Streamer-Cards]]
+* [[Tabbed panel interface|Feature-Tabbed-Panel]]
+* [[View density modes|Feature-View-Density]]
+
+#### Back End (Core Logic & Data Management)
+* [[Automatic follower scraping|Feature-Follower-Scraping]]
+* [[Cross-platform "both" tracking|Feature-Cross-Platform]]
+* [[Debounced saving of settings|Feature-Debounced-Saving]]
+* [[Exclusion list with wildcard support|Feature-Exclusions]]
+* [[Factory reset with confirmation|Feature-Factory-Reset]]
+* [[Multi-profile system|Feature-Multi-Profile]]
+* [[Persistent storage|Feature-Storage]]
+* [[Real-time countdown for next check|Feature-Countdown]]
+* [[Scheduled background checks|Feature-Background-Checks]]
+* [[Smart notification cooldown|Feature-Notification-Cooldown]]
+
+#### Notifications
+* [[Custom sound alert for favorites|Feature-Custom-Sounds]]
+* [[Desktop notifications|Feature-Desktop-Notifications]]
+* [[First-run permission request|Feature-Permission-Request]]
+* [[Group notification threshold|Feature-Group-Threshold]]
+* [[Notification permission button|Feature-Notification-Button]]
+
+#### Mobile & Responsive Features
+* [[Automatic mobile drawer mode|Feature-Mobile-Mode]]
+* [[Responsive column counts|Feature-Responsive-Columns]]
+
+#### Extension-Specific Features
+* [[Background API requests|Feature-Background-API]]
+* [[Live count badge updates|Feature-Badge-Updates]]
+* [[Real-time cross-tab synchronization|Feature-Cross-Tab]]
+
+</details>
+
 * **[[Installation Guide|Installation]]**
 * **[[FAQ & Troubleshooting|FAQ]]**
 * **[[Holiday Themes|Holiday-Themes]]**
 
 ---
+
 ### Development
 * [[Changelog|Changelog]]
 * [[Known Issues|Known-Issues]]
