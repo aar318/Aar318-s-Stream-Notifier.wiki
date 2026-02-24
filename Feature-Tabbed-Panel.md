@@ -1,8 +1,18 @@
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/0926d618-d19d-4a4a-82ee-c47ff2cb2fd9" width="48%" alt="Tabbed Panel - Streamers Tab" />
-<img src="https://github.com/user-attachments/assets/b9005a03-48a6-445b-b16d-faab160802ea" width="48%" alt="Tabbed Panel - Exclusions Tab" />
-<img src="https://github.com/user-attachments/assets/a893f887-4633-4e04-abf6-4770aebeec86" width="48%" alt="Tabbed Panel - Settings Tab" />
+
+  <a href="https://github.com/user-attachments/assets/0926d618-d19d-4a4a-82ee-c47ff2cb2fd9">
+    <img src="https://github.com/user-attachments/assets/0926d618-d19d-4a4a-82ee-c47ff2cb2fd9" width="48%" alt="Tabbed Panel - Streamers Tab" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/b9005a03-48a6-445b-b16d-faab160802ea">
+    <img src="https://github.com/user-attachments/assets/b9005a03-48a6-445b-b16d-faab160802ea" width="48%" alt="Tabbed Panel - Exclusions Tab" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/a893f887-4633-4e04-abf6-4770aebeec86">
+    <img src="https://github.com/user-attachments/assets/a893f887-4633-4e04-abf6-4770aebeec86" width="48%" alt="Tabbed Panel - Settings Tab" />
+  </a>
+
 </div>
 
 # Tabbed Panel Interface
