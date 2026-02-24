@@ -1,0 +1,14 @@
+
+<img width="781" height="535" alt="image" src="https://github.com/user-attachments/assets/d80fe214-e8a8-4146-b99f-92ab28151c16" />
+
+
+# Clickable Streamer Rows
+
+Clickable Streamer Rows make it easy to jump directly into a stream from the dashboard. Instead of manually searching for a streamer or opening their page in a new tab, you can simply click their row in the panel and go straight to their live channel.
+
+What This Feature Does
+- Turns each streamer row into a clickable link
+- Opens the streamer’s channel in a new browser tab
+- Works for both Twitch and Kick
+- Respects your platform preference and profile settings
+- Still allows interaction with other row elements (favorite star, audio preview, etc.)
