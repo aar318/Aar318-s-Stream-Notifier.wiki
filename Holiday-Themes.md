@@ -43,5 +43,6 @@ The extension also includes a Holiday Preview panel inside the settings menu. Th
 - The exact calendar date it will activate
 - The range window (how many days before/after the date the theme will appear)
 This gives users a quick, visual way to understand which seasonal theme is coming up next and when it will take effect.
-Preview example:
+
+Example:
 <img width="282" height="96" alt="{50CDF837-0D7D-4B0C-B4E9-4CA0ED298BC2}" src="https://github.com/user-attachments/assets/128c2d7c-af38-47ef-8328-7a4a5e1a43bc" />
