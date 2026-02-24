@@ -8,7 +8,7 @@ Front End (UI / User Experience)
 - Debug log output box (when enabled)
 - Draggable floating toggle button with live online count badge
 - Favorite star system that sorts favorites to the top
-- Holiday theme preview button displaying current and next holidays with dates
+- Holiday theme preview button displaying current and next holidays with dates - [[Holiday Overview|Holiday-Themes]]
 - Holiday-themed seasonal button styles and emojis
 - Inline Kick iframe live preview for active streams
 - Mobile bottom-drawer panel with backdrop on small screens
