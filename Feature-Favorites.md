@@ -1,7 +1,14 @@
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/a9d34318-e452-49b1-b13b-7213476551aa" width="65%" alt="Favorites Example" />
-<img src="https://github.com/user-attachments/assets/af781440-9e8e-4c61-af03-26a61d60d325" width="30%" alt="Favorite Star Icon" />
+
+  <a href="https://github.com/user-attachments/assets/a9d34318-e452-49b1-b13b-7213476551aa">
+    <img src="https://github.com/user-attachments/assets/a9d34318-e452-49b1-b13b-7213476551aa" width="65%" alt="Favorites Example" />
+  </a>
+
+  <a href="https://github.com/user-attachments/assets/af781440-9e8e-4c61-af03-26a61d60d325">
+    <img src="https://github.com/user-attachments/assets/af781440-9e8e-4c61-af03-26a61d60d325" width="30%" alt="Favorite Star Icon" />
+  </a>
+
 </div>
 
 # Favorite Streamers
