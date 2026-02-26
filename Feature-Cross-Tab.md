@@ -1,3 +1,23 @@
+<div style="margin-bottom: 20px;">
+
+  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+     style="
+       display: inline-block;
+       padding: 10px 18px;
+       background: #ffdd57;
+       color: #000;
+       font-weight: bold;
+       border-radius: 6px;
+       text-decoration: none;
+       font-size: 16px;
+       transition: transform 0.15s ease;
+     "
+     onmouseenter="this.style.transform='scale(1.15)'"
+     onmouseleave="this.style.transform='scale(1)'">
+    ☕ Donate
+  </a>
+
+</div>
 
 # Cross‑Tab Synchronization
 Cross‑Tab Synchronization keeps all open tabs perfectly in sync by listening for changes in persistent storage. Whenever one tab updates streamer data, settings, profiles, exclusions, or notification history, every other tab updates instantly — no refresh required.
