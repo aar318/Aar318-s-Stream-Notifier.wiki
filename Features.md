@@ -19,8 +19,6 @@
 
 </div>
 
-# Feature List
-
 ## Front End (UI / User Experience)
 * [[Adjustable opacity sliders|Feature-Opacity]]
 * [[Audio preview button with volume slider|Feature-Audio-Preview]]
