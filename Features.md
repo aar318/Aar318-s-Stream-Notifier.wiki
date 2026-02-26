@@ -1,4 +1,3 @@
-# Aar318’s Stream Notifier v3.33.1.0
 <div style="margin-bottom: 20px;">
 
   <a href="https://streamelements.com/hor318/tip" target="_blank" 
