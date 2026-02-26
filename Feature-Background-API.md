@@ -1,3 +1,23 @@
+<div style="margin-bottom: 20px;">
+
+  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+     style="
+       display: inline-block;
+       padding: 10px 18px;
+       background: #ffdd57;
+       color: #000;
+       font-weight: bold;
+       border-radius: 6px;
+       text-decoration: none;
+       font-size: 16px;
+       transition: transform 0.15s ease;
+     "
+     onmouseenter="this.style.transform='scale(1.15)'"
+     onmouseleave="this.style.transform='scale(1)'">
+    ☕ Donate
+  </a>
+
+</div>
 
 # Background API Requests
 The extension performs all API requests in the background using runtime messaging, ensuring fast, reliable data fetching without blocking the UI. This allows the panel to stay smooth and responsive while the background script handles Twitch and Kick lookups behind the scenes.
