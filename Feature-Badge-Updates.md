@@ -1,3 +1,23 @@
+<div style="margin-bottom: 20px;">
+
+  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+     style="
+       display: inline-block;
+       padding: 10px 18px;
+       background: #ffdd57;
+       color: #000;
+       font-weight: bold;
+       border-radius: 6px;
+       text-decoration: none;
+       font-size: 16px;
+       transition: transform 0.15s ease;
+     "
+     onmouseenter="this.style.transform='scale(1.15)'"
+     onmouseleave="this.style.transform='scale(1)'">
+    ☕ Donate
+  </a>
+
+</div>
 
 <img width="335" height="210" alt="image" src="https://github.com/user-attachments/assets/ac87db33-295a-4a6e-8dc3-b7fd18dabc0d" />
 
