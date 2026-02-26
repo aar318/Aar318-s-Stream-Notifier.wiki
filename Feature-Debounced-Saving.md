@@ -1,3 +1,23 @@
+<div style="margin-bottom: 20px;">
+
+  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+     style="
+       display: inline-block;
+       padding: 10px 18px;
+       background: #ffdd57;
+       color: #000;
+       font-weight: bold;
+       border-radius: 6px;
+       text-decoration: none;
+       font-size: 16px;
+       transition: transform 0.15s ease;
+     "
+     onmouseenter="this.style.transform='scale(1.15)'"
+     onmouseleave="this.style.transform='scale(1)'">
+    ☕ Donate
+  </a>
+
+</div>
 
 # Debounced Saving
 Debounced Saving ensures that all your settings, streamer lists, and UI preferences are saved efficiently without slowing down the browser. Instead of writing to storage every time something changes, the extension waits briefly and then saves everything in a single, optimized batch.
