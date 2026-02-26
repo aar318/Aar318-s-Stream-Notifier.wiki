@@ -1,0 +1,22 @@
+
+<img width="279" height="236" alt="image" src="https://github.com/user-attachments/assets/7535878d-ff19-4989-9b46-c6facc014ee2" />
+
+# Reset Exclusions
+Clears your entire list of excluded domains and URL patterns, allowing the floating Streamers button to appear everywhere again (unless restricted by other settings).
+
+## Why Reset Exclusions Exists
+Over time, users often add many exclusions—sometimes while testing, sometimes accidentally, and sometimes because a site temporarily conflicted with the UI. Resetting exclusions provides a quick way to:
+- Undo accidental or outdated exclusions
+- Restore the button on sites where it disappeared
+- Clean up a long or messy exclusion list
+- Start fresh after importing a configuration
+- Resolve issues where the button isn’t appearing but should
+This action resets only the exclusion list, not any other settings.
+
+## What Reset Exclusions Does
+When triggered, the extension:
+- Deletes all saved domain and URL‑pattern exclusions
+- Immediately allows the floating button to appear on all sites (unless restricted by “Show Button on All Sites”)
+- Does not modify streamer lists, profiles, alerts, or UI settings
+- Does not affect platform‑specific visibility rules
+It is a safe, non-destructive reset focused solely on visibility rules.
