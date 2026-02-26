@@ -4,12 +4,12 @@
 # Show Button on All Sites
 Controls where the floating Stream Notifier button appears while browsing.
 
-## 🔎 What This Feature Does
+## What This Feature Does
 This setting determines whether the floating Streamers button appears on every website or only on Twitch and Kick. It helps the extension feel more natural depending on how you use it:
 - Some users want the button visible everywhere for quick access.
 - Others prefer it to appear only on streaming platforms, making it feel like a built‑in Twitch/Kick enhancement rather than a global overlay.
 
-## 🧭 Behavior Overview
+## Behavior Overview
 ### When Enabled: “Show Button on All Sites”
 - The floating Streamers button appears on every website you visit.
 - You can open the dashboard at any time, even when you’re not on Twitch or Kick.
@@ -19,7 +19,7 @@ This setting determines whether the floating Streamers button appears on every w
 - On all other websites, the button stays hidden.
 - This makes the extension feel more like a native part of Twitch/Kick, reducing visual clutter elsewhere.
 
-## 🧩 Extension‑Specific Behavior
+## Extension‑Specific Behavior
 This feature is especially useful in the browser extension version, where users expect the UI to blend into the browsing experience.
 ### When disabled:
 - The button is hidden on unrelated sites (Google, Reddit, YouTube, etc.).
