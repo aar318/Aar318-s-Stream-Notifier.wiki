@@ -27,6 +27,7 @@
 * [[Responsive grid layouts|Feature-Responsive-Grid]]
 * [[Search bar for filtering streamers|Feature-Search]]
 * [[Settings tab|Feature-Settings]]
+* [[Show Button on All Sites|Feature-Show-Button-All-Sites]]
 * [[Simple UI mode|Feature-Simple-UI]]
 * [[Streamer cards|Feature-Streamer-Cards]]
 * [[Tabbed panel interface|Feature-Tabbed-Panel]]
@@ -37,10 +38,17 @@
 * [[Cross-platform "both" tracking|Feature-Cross-Platform]]
 * [[Debounced saving of settings|Feature-Debounced-Saving]]
 * [[Exclusion list with wildcard support|Feature-Exclusions]]
+* [[Export configuration|Feature-Export-Config]]
 * [[Factory reset with confirmation|Feature-Factory-Reset]]
+* [[Import configuration|Feature-Import-Config]]
 * [[Multi-profile system|Feature-Multi-Profile]]
 * [[Persistent storage|Feature-Storage]]
 * [[Real-time countdown for next check|Feature-Countdown]]
+* [[Refresh configuration|Feature-Refresh-Config]]
+* [[Reset alerts|Feature-Reset-Alerts]]
+* [[Reset exclusions|Feature-Reset-Exclusions]]
+* [[Reset pending actions|Feature-Reset-Pending]]
+* [[Reset streamers|Feature-Reset-Streamers]]
 * [[Scheduled background checks|Feature-Background-Checks]]
 * [[Smart notification cooldown|Feature-Notification-Cooldown]]
 
@@ -57,6 +65,8 @@
 
 #### Extension-Specific Features
 * [[Background API requests|Feature-Background-API]]
+* [[Import Kick Following|Feature-Kick-Following]]
+* [[Import Twitch Following|Feature-Twitch-Following]]
 * [[Live count badge updates|Feature-Badge-Updates]]
 * [[Real-time cross-tab synchronization|Feature-Cross-Tab]]
 
