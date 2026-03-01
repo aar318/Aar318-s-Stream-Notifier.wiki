@@ -37,7 +37,7 @@ After installing, you’ll want to pin the Stream Notifier icon so the floating 
 ## 🧪 First‑Run Setup
 When you open the extension for the first time:
 - You’ll be asked to grant notification permission
-- The floating Streamers button will appear on the right side of your browser
+- The floating Streamers button will appear on the left side of the page, or the right of the extension bar
 - After installing the extension, be sure to refresh any existing pages and you should see the injected streamers button. You can also begin using the extension directly from the extension bar at that point
 <img width="607" height="51" alt="image" src="https://github.com/user-attachments/assets/897c42d9-a8cf-42aa-828f-404686a2875a" />
 
