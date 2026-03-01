@@ -37,7 +37,7 @@ After installing, you’ll want to pin the Stream Notifier icon so the floating 
 ## 🧪 First‑Run Setup
 When you open the extension for the first time:
 - You’ll be asked to grant notification permission when you launch Twitch
-<img width="321" height="193" alt="image" src="https://github.com/user-attachments/assets/96e45069-cdaf-43b6-bc87-3f5e75a4416a" />
+<img width="319" height="177" alt="image" src="https://github.com/user-attachments/assets/ff225f72-2972-4484-88b5-ae8a11f45772" />
 
 - The floating Streamers button will appear on the left side of the page, or the right of the extension bar
 - After installing the extension, be sure to refresh any existing pages and you should see the injected streamers button. You can also begin using the extension directly from the extension bar at that point
