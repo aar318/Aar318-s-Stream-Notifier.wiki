@@ -1,6 +1,5 @@
 <div style="display: flex; gap: 12px; margin-bottom: 20px; align-items: center;">
 
-  <!-- StreamElements Donate -->
   <a href="https://streamelements.com/hor318/tip" target="_blank"
      style="
        display: inline-block;
@@ -18,7 +17,6 @@
     ☕ Donate (StreamElements)
   </a>
 
-  <!-- Ko-fi Button (GitHub Wiki–friendly) -->
   <a href="https://ko-fi.com/M4M81VBQPJ" target="_blank" style="display: inline-block;">
     <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3"
          alt="Support me on Ko-fi"
