@@ -1,6 +1,7 @@
-<div style="margin-bottom: 20px;">
+<div style="display: flex; gap: 12px; margin-bottom: 20px; align-items: center;">
 
-  <a href="https://streamelements.com/hor318/tip" target="_blank" 
+  <!-- StreamElements Donate -->
+  <a href="https://streamelements.com/hor318/tip" target="_blank"
      style="
        display: inline-block;
        padding: 10px 18px;
@@ -14,7 +15,14 @@
      "
      onmouseenter="this.style.transform='scale(1.15)'"
      onmouseleave="this.style.transform='scale(1)'">
-    ☕ Donate
+    ☕ Donate (StreamElements)
+  </a>
+
+  <!-- Ko-fi Button (GitHub Wiki–friendly) -->
+  <a href="https://ko-fi.com/M4M81VBQPJ" target="_blank" style="display: inline-block;">
+    <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3"
+         alt="Support me on Ko-fi"
+         width="120" height="35" />
   </a>
 
 </div>
