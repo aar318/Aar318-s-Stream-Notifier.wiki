@@ -27,11 +27,10 @@
 
 # Installation Guide
 ## 🔧 Install the Extension
-Stream Notifier is currently under review for the Chrome Web Store.
-Once it’s approved, you’ll be able to install it with a single click.
-Chrome Web Store Link:
-(Coming soon — pending review)
-I’ll update this page as soon as the extension is published.
+
+
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gcefcahooahpacecifgnolkeboopndck.svg)](https://chrome.google.com/webstore/detail/violentmonkey/gcefcahooahpacecifgnolkeboopndck)
+
 
 ## 📌 Pin the Extension (Recommended)
 After installing, you’ll want to pin the Stream Notifier icon so the floating toggle button can be quickly accessed.
