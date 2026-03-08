@@ -28,8 +28,20 @@
 # Changelog
 This page tracks all major updates, improvements, fixes, and new features added to the extension. It provides a clear history of how the project has evolved over time and links to the full Feature List for deeper explanations of each feature.
 ➡️ See all features here: [[Feature List|Features]]
+<details>
+  <summary><strong>Version 3.33.2.0 — Performance Updates</strong></summary>
 
-## Version 3.33.1.0 — Initial Public Release
+<br>
+
+- Performance updates
+- Safeguarding various sections to prevent memory leaks
+
+</details>
+<details>
+  <summary><strong>Version 3.33.1.0 — Initial Public Release</strong></summary>
+
+<br>
+
 The first full release of the extension, including:
 - Core streamer detection for Twitch and Kick
 - Background checks with real‑time countdown
@@ -42,4 +54,7 @@ The first full release of the extension, including:
 - Full settings panel with import/export
 - Holiday themes and seasonal styling
 - Live count badge updates in the extension icon
+
 This version establishes the foundation for all future updates.
+
+</details>
