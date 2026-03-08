@@ -1,3 +1,20 @@
+<!--
+REUSABLE VERSION TEMPLATE:
+
+<details open>
+  <summary><strong>Version X.X.X.X — Title of Update</strong></summary>
+
+<br>
+
+- Bullet point  
+- Bullet point  
+- Bullet point  
+
+Optional paragraph.
+
+</details>
+-->
+
 <div style="display: flex; gap: 12px; margin-bottom: 20px; align-items: center;">
 
   <a href="https://streamelements.com/hor318/tip" target="_blank"
@@ -28,7 +45,7 @@
 # Changelog
 This page tracks all major updates, improvements, fixes, and new features added to the extension. It provides a clear history of how the project has evolved over time and links to the full Feature List for deeper explanations of each feature.
 ➡️ See all features here: [[Feature List|Features]]
-<details>
+<details open>
   <summary><strong>Version 3.33.2.0 — Performance Updates</strong></summary>
 
 <br>
